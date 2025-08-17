@@ -59,7 +59,7 @@ include './inc/db_close.php';
           <div class="form-text error"><?php echo $errors['emailError'] ?></div>
         </div>
 
-        <button name="submit" type="submit" class="btn btn-primary">ارسال المعلومات</button>
+        <button name="submit" type="submit" class="btn-primary">ارسال المعلومات</button>
       </form>
     </div>
   </div>
@@ -97,18 +97,5 @@ include './inc/db_close.php';
 
 
 
-  <div id="cards" class="row mb-5 pb-5">
 
-
-    <div class="col-sm-6">
-      <div class="card my-2 bg-light">
-        <div class="card-body">
-          <h5 class="card-title"></h5>
-          <p class="card-text"><?php echo htmlspecialchars($user['email']) ?></p>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
   <?php include 'parts/footer.php'; ?>

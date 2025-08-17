@@ -37,6 +37,6 @@ const modal = new bootstrap.Modal("#modal", {
 });
 
 win.addEventListener("click", function () {
-  loader.style.display = "block";
   sim = setInterval(progressSim, 30);
+  loader.style.display = "block";
 });
